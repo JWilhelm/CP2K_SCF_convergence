@@ -1,8 +1,6 @@
 # CP2K optimization of SCF settings
 
-This repository tests which CP2K SCF setting converges every system of a broad test set in **one single run from `SCF_GUESS ATOMIC`**: no restarts, no two-step runs, and no tuning for single systems. The test set contains molecules, liquids, crystals, surfaces, interfaces and metals with up to 192 atoms. Every system is computed in every basis set from DZVP up to aug-TZ2 and ccGRB-Q, plus cc-pVQZ for all systems with elements H–Ar.
-
-Basis-set labels used in this README: DZVP, TZVP and TZV2P are `DZVP-`, `TZVP-` and `TZV2P-MOLOPT-PBE-GTH`; aug-DZ2 and aug-TZ2 are the augmented sets `aug-DZVP-MOLOPT-GTH` tier 2 and `aug-TZVP-MOLOPT-GTH` tier 2; cc-pVQZ is `cc-pVQZ-GTH`.
+This repository tests which CP2K SCF setting converges every system of a broad test set in **one single run from `SCF_GUESS ATOMIC`**: no restarts, no two-step runs, and no tuning for single systems. The test set contains molecules, liquids, crystals, surfaces, interfaces and metals with up to 192 atoms. Every system is computed in every basis set from DZVP-GTH-MOLOPT up to aug-TZVP-GTH-MOLOPT-tier2 and ccGRB-Q, plus cc-pVQZ.
 
 Folders:
 - [`closed_shell/`](closed_shell): the closed-shell (non-magnetic) systems, 49 systems and 25 displaced structures.
