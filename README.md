@@ -20,7 +20,7 @@ Diagonalisation with Broyden mixing (α 0.15, β 0.4 bohr⁻¹, 8 stored densiti
   MAX_SCF 300
   ADDED_MOS <about 0.2 x number of occupied orbitals + 10>
   CHOLESKY OFF          ! orthogonalisation with S^-1/2 ...
-  EPS_EIGVAL 1.0E-6     ! ... overlap eigenvalues below 1e-6 removed
+  EPS_EIGVAL 1.0E-6     ! eigenvalues of S-matrix below 1e-6 removed
   &DIAGONALIZATION ON
     ALGORITHM STANDARD
   &END DIAGONALIZATION
