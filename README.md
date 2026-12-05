@@ -39,9 +39,9 @@ Diagonalisation with Broyden mixing (α 0.15, β 0.4 bohr⁻¹, 8 stored densiti
 
 Use the same setting for insulators and metals, and for small and large basis sets.
 
-## Result
+## Result (non-magnetic systems)
 
-This setting converges **490 of 490 runs** at `EPS_SCF 1.0E-8`: 322 of 322 runs with a band gap and 168 of 168 without. Each run is one system in one basis set.
+This setting converges **490 of 490 runs** of the non-magnetic systems at `EPS_SCF 1.0E-8`: 322 of 322 runs with a band gap and 168 of 168 without. Each run is one system in one basis set.
 
 Number of SCF steps at `EPS_SCF 1.0E-8`:
 
@@ -57,6 +57,15 @@ The CP2K defaults converge far less often (`EPS_SCF 1.0E-7`):
 | OT | 133 of 320 runs with a band gap |
 | Diagonalisation | 219 of 320 runs with a band gap |
 | Smearing with the default mixing | 43 of 166 runs without a band gap |
+
+## Magnetic systems
+
+The magnetic systems are a separate test with spin-polarised (UKS) runs; the 490 of 490 above do not include them. A run counts as reached only if it converged and its energy is within 1 meV of the lowest one found for the system and this lowest state is confirmed (by a second CP2K run from another setting or start, or by Quantum ESPRESSO); every run without convergence or without such a reference counts as not reached.
+
+- [`magnetic/`](magnetic) (350 runs: Fe₂ dimers, magnetic and non-magnetic crystals, Heusler compounds, oxides, metal slabs with water; GPW, GAPW and all-electron basis sets): one SCF from the atomic guess, Broyden mixing of spin and charge density in one history (PR [cp2k/cp2k#6754](https://github.com/cp2k/cp2k/pull/6754), now in CP2K), Fermi–Dirac 1000 K (the 15 slab runs: three stages with another build, see [`magnetic/README.md`](magnetic/README.md)). **340 of 350 converged, 245 of 350 reached**; 65 have no independent reference yet.
+- [`magnetic/recipe/`](magnetic/recipe) (970 rows: 13 test sets, each listed with its source in [`magnetic/README.md`](magnetic/README.md)): three runs in a row (1000 K, in the sets marked `search` with `SPIN_SEARCH`, a local CP2K change that is not in CP2K; then 10 K and 300 K), each restarted from the one before. **822 of 970 converged, 738 of 970 reached**; 19 systems are not computed yet and count as not reached.
+
+No setting for magnetic systems is recommended yet.
 
 ## Comparison with Quantum ESPRESSO
 
