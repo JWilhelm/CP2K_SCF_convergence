@@ -7,7 +7,7 @@ The current set covers 26 elements (Ag, Al, As, Au, B, C, Ca, Cl, Cu, F, Fe, Ga,
 Folders:
 - [`closed_shell/`](closed_shell): the non-magnetic systems of this README, with the CP2K inputs and outputs of all runs of the recommended setting.
 - [`molecules/`](molecules): spin-polarised molecule calculations.
-- [`magnetic/`](magnetic): spin-polarised dimers, crystals, Heusler compounds, oxides and metal slabs with water (350 calculations), with inputs, outputs and a table of all calculations.
+- [`magnetic/`](magnetic): spin-polarised dimers, crystals, Heusler compounds, oxides and metal slabs with water, and further solid-state test sets, with inputs, outputs and tables of all calculations.
 
 ## Recommended setting
 
