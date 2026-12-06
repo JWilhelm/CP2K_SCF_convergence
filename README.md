@@ -66,14 +66,3 @@ The magnetic systems are a separate test with spin-polarised (UKS) runs. A run c
 - [`magnetic/recipe/`](magnetic/recipe) (970 rows: 13 test sets, each listed with its source in [`magnetic/README.md`](magnetic/README.md)): three runs in a row (1000 K, in the sets marked `search` with `SPIN_SEARCH`, a local CP2K change that is not in CP2K; then 10 K and 300 K), each restarted from the one before. **822 of 970 converged, 738 of 970 reached**; 19 systems are not computed yet and count as not reached.
 
 No setting for magnetic systems is recommended yet.
-
-## Comparison with Quantum ESPRESSO
-
-The converged CP2K results were compared with Quantum ESPRESSO 7.3.1 (same GTH-PBE pseudopotentials, same structures, Γ point): panel (a) shows the difference of the HOMO–LUMO gaps, panel (b) the difference of the electron densities for all basis sets.
-
-![CP2K vs Quantum ESPRESSO](closed_shell/figures/qe_compare.png)
-
-## Further information
-
-- [`problems.md`](problems.md) lists the runs and basis sets that caused problems, each with the facts and the way to solve it.
-- [`details.pdf`](details.pdf) describes the method, the 49 systems, the definition of a converged run, and the comparison of all SCF settings with figures.
